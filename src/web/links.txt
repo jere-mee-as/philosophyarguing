@@ -1,0 +1,250 @@
+# fights: A x B   ·   builds on: A > B (A builds on B)
+Socrates x The Sophists
+Plato x Aristotle
+Plato x Democritus & atomism
+Heraclitus x Parmenides & Zeno
+Stoicism x Epicurus
+Diogenes & the Cynics x Plato
+Epicurus x Arguments for God
+Free will x Determinism
+Compatibilism x Free will
+Modal realism x Kripke
+Idealism x Physicalism
+Mathematical platonism x Nominalism
+Eternalism x Free will
+Many-worlds x Occam's razor
+Spinoza x Descartes
+Leibniz x Spinoza
+Physicalism x Dualism
+Panpsychism x Physicalism
+The hard problem x Illusionism & Dennett
+Functionalism x The Chinese room
+AI consciousness x The Chinese room
+Integrated information theory x Functionalism
+Behaviorism x Chomsky
+Eliminative materialism x Dualism
+Behaviorism x Dualism
+Rationalism x Empiricism
+Hume x Kant
+Skepticism x Descartes
+Pragmatism x Descartes
+The Gettier problem x Plato
+Relativism x Scientific realism
+Quine x Logical positivism
+Popper x Kuhn
+Popper x Psychoanalysis
+Popper x Marx
+Kuhn x Scientific realism
+Bayesianism x Popper
+Feyerabend x Popper
+Scientism x Mysticism
+LessWrong rationalism x Derrida & postmodernism
+Wittgenstein x Logical positivism
+Logical positivism x Heidegger
+Analytic philosophy x Derrida & postmodernism
+Gödel x Russell
+Frege x Russell
+Kripke x Frege
+Chomsky x Sapir–Whorf
+Utilitarianism x Kant
+Utilitarianism x Deontology
+Utilitarianism x Virtue ethics
+Moral realism x Moral anti-realism
+Moral relativism x Human rights
+Moral relativism x Moral realism
+Nihilism x Moral realism
+Hedonism x Stoicism
+Egoism x Effective altruism
+The repugnant conclusion x Utilitarianism
+Moral luck x Kant
+Effective altruism x Ayn Rand
+Trolley problem x Deontology
+Antinatalism x The meaning of life
+Peter Singer x Ayn Rand
+Ayn Rand x Marx
+Retributivism x Utilitarianism
+Just war theory x Pacifism
+The experience machine x Hedonism
+Transhumanism x Conservatism
+Atheism x Arguments for God
+New Atheism x Intelligent design
+Pascal's wager x Atheism
+Agnosticism x New Atheism
+Intelligent design x Hume
+Calvinism x Free will
+Mysticism x Logical positivism
+Buddhism x Advaita Vedanta
+Daoism x Confucius
+Zen x Rationalism
+Karma & rebirth x Physicalism
+Sun Tzu x Pacifism
+The Bhagavad Gita x Pacifism
+Mindfulness x Byung-Chul Han
+Nietzsche x Socrates
+Nietzsche x Schopenhauer
+Kierkegaard x Hegel
+Sartre x Heidegger
+Camus x Sartre
+Heidegger x Descartes
+Hegel x Schopenhauer
+Levinas x Heidegger
+Dostoevsky x Utilitarianism
+Dostoevsky x Socialism
+Foucault x Chomsky
+Deleuze x Psychoanalysis
+Žižek x Rawls & liberalism
+Psychoanalysis x Behaviorism
+Frankfurt School x Capitalism
+Frankfurt School x Logical positivism
+Baudrillard x Marx
+Jung x Psychoanalysis
+Structuralism x Existentialism
+Mark Fisher x Capitalism
+Accelerationism x Social democracy
+Byung-Chul Han x Transhumanism
+Marx x Adam Smith
+Marx x Hayek
+Rawls & liberalism x Libertarianism
+Rawls & liberalism x Carl Schmitt
+Hobbes x Locke
+Hobbes x Rousseau
+Machiavelli x Virtue ethics
+Hayek x Socialism
+Hayek x Technocracy
+Arendt x Marx
+Socialism x Capitalism
+Libertarianism x Social democracy
+Anarchism x Hobbes
+Anarchism x Marx
+Conservatism x Rousseau
+Democracy x Technocracy
+Democracy x Neoreaction
+Nationalism x Human rights
+Centrism x Populism
+Populism x Technocracy
+Meritocracy x Rawls & liberalism
+Georgism x Libertarianism
+Neoreaction x Rawls & liberalism
+Free speech x Frankfurt School
+Universal basic income x Conservatism
+Plato > Socrates
+Aristotle > Plato
+Stoicism > Socrates
+Diogenes & the Cynics > Socrates
+Epicurus > Democritus & atomism
+Aquinas > Aristotle
+Augustine > Plato
+Virtue ethics > Aristotle
+Spinoza > Descartes
+Compatibilism > Hume
+Kant > Hume
+Hegel > Kant
+Marx > Hegel
+Frankfurt School > Marx
+Schopenhauer > Kant
+Nietzsche > Schopenhauer
+Existentialism > Kierkegaard
+Sartre > Existentialism
+Heidegger > Phenomenology
+Levinas > Phenomenology
+Camus > Existentialism
+Derrida & postmodernism > Structuralism
+Lacan > Psychoanalysis
+Lacan > Structuralism
+Žižek > Lacan
+Žižek > Hegel
+Deleuze > Nietzsche
+Foucault > Nietzsche
+Baudrillard > Structuralism
+Mark Fisher > Frankfurt School
+Accelerationism > Deleuze
+Byung-Chul Han > Foucault
+Utilitarianism > Hedonism
+Mill > Utilitarianism
+Peter Singer > Utilitarianism
+Effective altruism > Peter Singer
+Veganism > Peter Singer
+Antinatalism > Schopenhauer
+Deontology > Kant
+Human rights > Locke
+Rawls & liberalism > Kant
+Libertarianism > Locke
+Capitalism > Adam Smith
+Hayek > Adam Smith
+Socialism > Marx
+Social democracy > Socialism
+Democracy > Rousseau
+Analytic philosophy > Frege
+Russell > Frege
+Logical positivism > Wittgenstein
+Quine > Pragmatism
+Kripke > Analytic philosophy
+Popper > Hume
+LessWrong rationalism > Bayesianism
+Effective altruism > LessWrong rationalism
+Transhumanism > LessWrong rationalism
+Simulation theory > Transhumanism
+Many-worlds > Scientific realism
+Physicalism > Democritus & atomism
+Eliminative materialism > Physicalism
+Functionalism > Physicalism
+Illusionism & Dennett > Physicalism
+Dualism > Descartes
+The hard problem > Dualism
+Panpsychism > The hard problem
+Integrated information theory > Panpsychism
+AI consciousness > Functionalism
+Extended mind > Functionalism
+Behaviorism > Logical positivism
+Idealism > Empiricism
+Empiricism > Locke
+Hume > Empiricism
+Rationalism > Descartes
+Hume > Skepticism
+Mathematical platonism > Plato
+Modal realism > Leibniz
+Eternalism > Parmenides & Zeno
+Zen > Buddhism
+Mindfulness > Buddhism
+Karma & rebirth > Buddhism
+Advaita Vedanta > The Bhagavad Gita
+Calvinism > Augustine
+Pascal's wager > Arguments for God
+Intelligent design > Arguments for God
+New Atheism > Atheism
+Agnosticism > Hume
+Retributivism > Kant
+Just war theory > Augustine
+Just war theory > Aquinas
+Carl Schmitt > Hobbes
+Arendt > Heidegger
+Neoreaction > Carl Schmitt
+Technocracy > Plato
+Georgism > Adam Smith
+Free speech > Mill
+Universal basic income > Georgism
+Centrism > Aristotle
+Art & beauty > Kant
+The meaning of life > Existentialism
+Moral anti-realism > Hume
+Moral relativism > Relativism
+Relativism > The Sophists
+Nihilism > Nietzsche
+Ayn Rand > Egoism
+Hedonism > Epicurus
+Moral realism > Plato
+Cioran > Schopenhauer
+Feyerabend > Kuhn
+Scientism > Logical positivism
+Gödel > Mathematical platonism
+Determinism > Democritus & atomism
+Personal identity > Locke
+Why there's something > Leibniz
+Mereological nihilism > Democritus & atomism
+Pythagoras > Mathematical platonism
+Occam's razor > Nominalism
+The liar paradox > Russell
+Vagueness > Analytic philosophy
+Sapir–Whorf > Structuralism
+Trolley problem > Utilitarianism
+Moral luck > Virtue ethics
